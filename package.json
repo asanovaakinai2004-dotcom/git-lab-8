@@ -1,0 +1,26 @@
+{
+  "name": "git-lab-8",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asanovaakinai2004-dotcom/git-lab-8.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/asanovaakinai2004-dotcom/git-lab-8/issues"
+  },
+  "homepage": "https://github.com/asanovaakinai2004-dotcom/git-lab-8#readme",
+  "devDependencies": {
+    "@commitlint/cli": "^21.0.1",
+    "@commitlint/config-conventional": "^21.0.1",
+    "husky": "^9.1.7"
+  }
+}
